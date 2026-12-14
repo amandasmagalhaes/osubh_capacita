@@ -4,7 +4,7 @@ date: "2026-09-11"
 ---
 
 
-## Objetivo
+## Objetivo 
 
 Promover a capacitação e a troca de conhecimentos entre professores, pesquisadores e alunos por meio de discussões sobre métodos de pesquisa, análise de dados, artigos científicos, trabalhos em andamento e novas propostas.
 
