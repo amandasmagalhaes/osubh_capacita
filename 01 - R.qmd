@@ -4,7 +4,7 @@ date: "2026-09-11"
 ---
 
 
-## R
+## R 
 
 ![](figuras/programming_languages.jpeg){width="100%" fig-align="center"}
 
